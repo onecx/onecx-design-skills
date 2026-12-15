@@ -9,7 +9,8 @@ description: Runs this OneCX app (Angular or React microfrontend) in a browser w
 and answers the BFF calls with mock data you write. The test page, mocks and screenshots live in a work folder outside the repo,
 so the app repo stays unchanged: change app code only for the feature you work on, never to make the test page work.
 
-`T` below means `node .claude/skills/run-test-instance/onecx-test.mjs`. Run every command in the root folder of the app repo.
+`T` below means `node <this-skill-folder>/onecx-test.mjs`, wherever the skill is installed (e.g. `.claude/skills/run-test-instance/`).
+Always call it through `node`, never by its bare path. Run every command in the root folder of the app repo.
 
 ## Steps (do them in order, tick them off in your reply)
 
